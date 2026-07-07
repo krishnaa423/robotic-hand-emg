@@ -1,4 +1,4 @@
-# Robotic Hand Using EEG / EMG
+# Robotic Hand Using EMG
 
 This repository archives an undergraduate Cornell ECE robotics project that was later published in *Circuit Cellar* magazine in October 2017 as "Building a Robot Hand" by Michael Haidar, Jason Hwang, and Srikrishnaa Vadivel.
 
@@ -13,8 +13,6 @@ Core elements:
 - Microchip PIC32 firmware for ADC sampling, moving-average filtering, threshold logic, and finger identification
 - Servo-driven robotic hand actuation using fishing-line tendon routing
 - Human-interface and embedded-systems integration spanning sensing, signal processing, control, and mechatronics
-
-Although this repo follows the requested `robotic-hand-eeg` naming, the published article itself describes the sensing approach as non-invasive surface EMG.
 
 ## Publication
 
